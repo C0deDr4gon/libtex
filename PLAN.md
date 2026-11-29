@@ -10,7 +10,7 @@ Human check each step. Claude do next step only after ok.
 - [ ] Wider SIMD in encoders (BC7 / BC6H index pick, 8 pixels per step) where blocks stay bit identical.
 
 ## GPU (DX12)
-- [ ] Decide: DX12 only (NoiseBuilder) or WebGPU too (Texel / Meshlet wasm). Test = decode error within CPU error x 1.0x, not hash (GPU float not bit same).
+- [x] Decide: DX12 only, HLSL shaders (NoiseBuilder). WebGPU later. Test = decode error within CPU error x 1.0x, not hash (GPU float not bit same).
 - [ ] gpu.h: tex_gpu_* API: caller gives ID3D12Device + queue + buffers. No alloc, no globals. C with COBJMACROS.
 - [ ] BC1 compute shader (HLSL text in header, dxc compile check in CI / tests). One thread per block. PCA + lsq, no Best search.
 - [ ] BC4 / BC5 shader.
